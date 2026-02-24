@@ -1,0 +1,67 @@
+2026-02-24 20:52:15 [[31merror[39m] Unhandled rejection: Error: ETELEGRAM: 400 Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 695
+2026-02-24 20:52:21 [[31merror[39m] Unhandled rejection: Error: ETELEGRAM: 400 Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 695
+2026-02-24 20:54:36 [[31merror[39m] Unhandled rejection: ReferenceError: botUsername is not defined
+2026-02-24 20:54:41 [[31merror[39m] Unhandled rejection: ReferenceError: botUsername is not defined
+2026-02-24 20:58:24 [[31merror[39m] Unhandled rejection: Error: ETELEGRAM: 400 Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 546
+2026-02-24 20:58:35 [[31merror[39m] Unhandled rejection: Error: ETELEGRAM: 400 Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 546
+2026-02-24 21:19:33 [[31merror[39m] Polling error: EFATAL: AggregateError
+2026-02-24 21:19:33 [[31merror[39m] Image processing error: 
+2026-02-24 21:26:35 [[31merror[39m] Pack conversion error: 
+2026-02-24 21:37:45 [[31merror[39m] Pack conversion error: AggregateError
+AggregateError
+    at AxiosError.from (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/node_modules/axios/lib/core/AxiosError.js:7:28)
+    at RedirectableRequest.handleRequestError (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/node_modules/axios/lib/adapters/http.js:820:25)
+    at RedirectableRequest.emit (node:events:531:35)
+    at eventHandlers.<computed> (/home/kaizn/Documents/Auto-Sticky/AutoStick/node_modules/follow-redirects/index.js:49:24)
+    at ClientRequest.emit (node:events:519:28)
+    at emitErrorEvent (node:_http_client:107:11)
+    at TLSSocket.socketErrorListener (node:_http_client:574:5)
+    at TLSSocket.emit (node:events:519:28)
+    at emitErrorNT (node:internal/streams/destroy:170:8)
+    at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+    at Axios.request (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/node_modules/axios/lib/core/Axios.js:46:41)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async getStickerSet (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/services/telegramService.js:13:20)
+    at async processStickerPack (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/bot.js:84:22)
+    at async Object.callback (file:///home/kaizn/Documents/Auto-Sticky/AutoStick/bot.js:213:22)
+2026-02-24 22:42:40 [[31merror[39m] Polling error: EFATAL: Error: read ETIMEDOUT
+2026-02-24 22:43:28 [[31merror[39m] Failed to get bot info: EFATAL: AggregateError
+2026-02-24 22:43:28 [[31merror[39m] Polling error: EFATAL: AggregateError
+2026-02-24 22:44:20 [[31merror[39m] Image processing error: AggregateError
+2026-02-24 22:50:26 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:30 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:35 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:38 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:43 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:46 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:51 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:50:55 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:05 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:06 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:14 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:16 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:25 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:26 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:34 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:34 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:42 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:42 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:50 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:50 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:58 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:51:59 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:07 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:08 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:15 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:16 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:23 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:24 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:32 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:33 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:40 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:41 [[31merror[39m] Polling error: ETELEGRAM: 409 Conflict: terminated by other getUpdates request; make sure that only one bot instance is running
+2026-02-24 22:52:59 [[31merror[39m] Polling error: EFATAL: AggregateError
+2026-02-24 22:53:00 [[31merror[39m] Polling error: EFATAL: AggregateError
+2026-02-24 23:07:11 [[31merror[39m] Polling error: EFATAL: AggregateError
+2026-02-24 23:13:29 [[31merror[39m] Image processing error: timeout of 15000ms exceeded
